@@ -17707,5 +17707,92 @@
       }
     ],
     "added_at": "2026-11-18T17:41:25.655Z"
+  },
+  {
+    "place_id": "ChIJ0_TE8frk3JQRZQV_yY9JwS8",
+    "name": "Auditório John Henry Newman",
+    "formatted_address": "R. Imac. Conceição, 1155 - Prado Velho, Curitiba - PR, 80215-901, Brasil",
+    "address_components": [
+      {
+        "long_name": "1155",
+        "short_name": "1155",
+        "types": [
+          "street_number"
+        ]
+      },
+      {
+        "long_name": "Rua Imaculada Conceição",
+        "short_name": "R. Imac. Conceição",
+        "types": [
+          "route"
+        ]
+      },
+      {
+        "long_name": "Prado Velho",
+        "short_name": "Prado Velho",
+        "types": [
+          "political",
+          "sublocality",
+          "sublocality_level_1"
+        ]
+      },
+      {
+        "long_name": "Curitiba",
+        "short_name": "Curitiba",
+        "types": [
+          "administrative_area_level_2",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Paraná",
+        "short_name": "PR",
+        "types": [
+          "administrative_area_level_1",
+          "political"
+        ]
+      },
+      {
+        "long_name": "Brasil",
+        "short_name": "BR",
+        "types": [
+          "country",
+          "political"
+        ]
+      },
+      {
+        "long_name": "80215-901",
+        "short_name": "80215-901",
+        "types": [
+          "postal_code"
+        ]
+      }
+    ],
+    "geometry": {
+      "location": {
+        "lat": -25.4517055,
+        "lng": -49.2520456
+      }
+    },
+    "types": [
+      "point_of_interest",
+      "establishment"
+    ],
+    "business_status": "OPERATIONAL",
+    "editorial_summary": {
+      "language": "pt-br",
+      "overview": "Auditório da PUCPR junto à Biblioteca Central, em homenagem a São John Henry Newman. Reza a lenda que uma equipe de mais ou menos 1,70 metros fez uma apresentação incrível aqui em 2026. Há uma surpresa única para quem vier até este local!"
+    },
+    "formatted_phone_number": "(41) 3271-1555",
+    "international_phone_number": "+55 41 3271-1555",
+    "url": "https://www.google.com/maps/place/?q=place_id:ChIJ0_TE8frk3JQRZQV_yY9JwS8",
+    "rating": 4.5,
+    "user_ratings_total": 139,
+    "photos": [],
+    "tags": [
+      "curiosidade"
+    ],
+    "stampId": "stamp_macro",
+    "added_at": "2026-11-29T00:00:00.000Z"
   }
 ]
