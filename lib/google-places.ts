@@ -1,20 +1,17 @@
 import { PlaceDetails, PlaceSearchResult } from "./types";
 
-function getApiKey(customKey?: string | null): string {
-  const key =
-    customKey?.trim() ||
-    process.env.GOOGLE_PLACES_API_KEY?.trim() ||
-    "AIzaSyAJN7mefj4MpTmRg6goENsGbKAZ3xU-CJU";
+function getApiKey(): string {
+  const key = process.env.GOOGLE_PLACES_API_KEY?.trim();
   if (!key) {
     throw new Error(
-      "Chave do Google Places API não configurada. Defina GOOGLE_PLACES_API_KEY no arquivo .env.local ou informe na interface."
+      "GOOGLE_PLACES_API_KEY não está definida. Configure a variável de ambiente (.env.local em dev, painel do host em produção)."
     );
   }
   return key;
 }
 
-export async function searchGooglePlaces(query: string, customApiKey?: string | null): Promise<PlaceSearchResult[]> {
-  const apiKey = getApiKey(customApiKey);
+export async function searchGooglePlaces(query: string): Promise<PlaceSearchResult[]> {
+  const apiKey = getApiKey();
   const trimmed = query.trim();
   if (!trimmed) return [];
 
@@ -45,8 +42,8 @@ export async function searchGooglePlaces(query: string, customApiKey?: string | 
   return results;
 }
 
-export async function getGooglePlaceDetails(placeId: string, customApiKey?: string | null): Promise<PlaceDetails> {
-  const apiKey = getApiKey(customApiKey);
+export async function getGooglePlaceDetails(placeId: string): Promise<PlaceDetails> {
+  const apiKey = getApiKey();
   if (!placeId) {
     throw new Error("place_id é obrigatório para buscar detalhes.");
   }
